@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏍️ Gupta Motors
+# Gupta Motors
 
 **Enterprise Dealership ERP & Automotive Service Management Portal**
 
@@ -18,7 +18,7 @@ A high-performance digital dealership web portal and enterprise workshop ERP bui
 
 <br />
 
-## 🌟 Overview
+## Overview
 
 Gupta Motors bridges physical showroom operations with a modern digital customer and workshop management experience:
 - **Interactive Showroom Showcase:** High-resolution vehicle catalogs displaying detailed technical specifications, on-road price estimates, and color variants.
@@ -28,25 +28,25 @@ Gupta Motors bridges physical showroom operations with a modern digital customer
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
-    subgraph Customer["🌐 Customer Experience Portal"]
+    subgraph Customer["Customer Experience Portal"]
         Catalog[Vehicle Catalog & Specs]
         Parts[OEM Spare Parts Store]
         Booking[Online Service Scheduling]
         Inquiry[Quotation & Finance Inquiries]
     end
 
-    subgraph ERP["⚙️ Dealership Operations & ERP"]
+    subgraph ERP["Dealership Operations & ERP"]
         Admin[Dealership Admin Console]
         JobCards[Digital Workshop Job Cards]
         InventoryMgr[Parts Inventory & Restock Alerts]
         CRM[Customer Relationship Ledger]
     end
 
-    subgraph Cloud["⚡ Backend & Infrastructure"]
+    subgraph Cloud["Backend & Infrastructure"]
         SupabaseAuth[Supabase Auth & RLS]
         Postgres[(PostgreSQL Database)]
         Storage[(Media & Vehicle Image CDN)]
@@ -66,7 +66,7 @@ flowchart TD
 
 ---
 
-## 🏬 Dealership Profile
+## Dealership Profile
 
 - **Entity:** Gupta Motors (Authorized Dealership & Service Center)
 - **Location:** G.T. Road, Kurawali, Mainpuri, Uttar Pradesh — 205265
@@ -75,7 +75,7 @@ flowchart TD
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 - **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Lucide Icons, Headless UI.
 - **Backend-as-a-Service:** Supabase (PostgreSQL, Row-Level Security, Storage).
@@ -83,7 +83,7 @@ flowchart TD
 
 ---
 
-## 🚀 Quickstart
+## Quickstart
 
 ### 1. Installation
 
